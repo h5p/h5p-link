@@ -41,7 +41,8 @@
         "name": "url",
         "type": "text",
         "importance": "high",
-        "label": "URL"
+        "label": "URL",
+        "maxLength": 2048
       }
     ]
   }
